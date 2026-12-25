@@ -1,16 +1,17 @@
-## Hi there 👋
+# Howdy, I'm MaltaHarmon 🌌
 
-<!--
-**MaltaHarmon/MaltaHarmon** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hello, world. Platform engineer.
 
-Here are some ideas to get you started:
+**Tech I use:** `Bash` · `Zig` · `Kotlin` · `C` · `Rust` · `Python`
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Interests
+
+- type systems
+- clean code
+- side projects
+
+### Who am I
+
+- 💬 Ask me about Linux
+- 🎯 Interested in type systems and clean code
+- 🌱 Learning Finnish and Spanish
